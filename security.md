@@ -9,15 +9,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/MYrznk6UZWk1PCXA8">
+<a href="https://share.google/kb7ndiY1pwN6Q94A0">
   <img src="https://img.shields.io/badge/📚_READ_PAPERS-FF3333?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=C81D1D" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/MYrznk6UZWk1PCXA8">
+<a href="https://share.google/kb7ndiY1pwN6Q94A0">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_TOOL-991B1B?style=for-the-badge&logo=windows11&logoColor=white&labelColor=7F1D1D" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/MYrznk6UZWk1PCXA8">
+<a href="https://share.google/kb7ndiY1pwN6Q94A0">
   <img src="https://img.shields.io/badge/🛡️_COMMUNITY-450A0A?style=for-the-badge&logo=discord&logoColor=white&labelColor=2A0606" height="50"/>
 </a>
 
@@ -215,7 +215,7 @@ Distributed under the **Educational License**. See [`LICENSE`](LICENSE) for deta
 
 <div align="center">
 
-<a href="https://share.google/MYrznk6UZWk1PCXA8">
+<a href="https://share.google/kb7ndiY1pwN6Q94A0">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_RESEARCH_KIT-FF3333?style=for-the-badge&logo=windows11&logoColor=white&labelColor=C81D1D" height="55"/>
 </a>
 
